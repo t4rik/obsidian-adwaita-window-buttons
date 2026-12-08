@@ -13,6 +13,17 @@ A Linux-only Obsidian plugin that applies GNOME Adwaita-style window controls to
 - Linux desktop only.
 - No external dependencies or network requests at runtime.
 
+## Screenshots
+
+### Light mode
+
+![Adwaita Window Buttons - Light mode](screenshots/light.png)
+
+### Dark mode
+
+![Adwaita Window Buttons - Dark mode](screenshots/dark.png)
+
+
 ## Requirements
 
 - Obsidian Desktop on Linux.
