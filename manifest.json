@@ -1,11 +1,10 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
-	"version": "1.0.0",
-	"minAppVersion": "1.0.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
-	"isDesktopOnly": false
+    "id": "obsidian-adwaita-window-buttons",
+    "name": "Adwaita Window Buttons",
+    "version": "0.1.0",
+    "minAppVersion": "1.0.0",
+    "description": "Applies GNOME Adwaita-style minimize, maximize and close buttons to Obsidian's custom Linux title bar.",
+    "author": "Tarik ROKHSANE",
+    "authorUrl": "https://github.com/t4rik",
+    "isDesktopOnly": true
 }
